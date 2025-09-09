@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshdeep Patil - Anime Coder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Anime Video -->
+  <video autoplay muted loop id="bg-video">
+    <source src="https://cdn.pixabay.com/video/2017/01/17/10355-200592040_large.mp4" type="video/mp4">
+  </video>
+
+  <!-- Overlay -->
+  <div class="overlay">
+    <!-- Hero Section -->
+    <header class="hero">
+      <h1>🌟 Harshdeep Patil 🌟</h1>
+      <p>Anime-Inspired Coder | Web Dev | Python | Java | Tech Explorer</p>
+      <div class="buttons">
+        <a href="#about" class="btn">About</a>
+        <a href="#projects" class="btn">Projects</a>
+        <a href="#tools" class="btn">Tools</a>
+        <a href="#contact" class="btn">Contact</a>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2>👨‍💻 About Me</h2>
+      <p>
+        Hello, I’m <strong>Harshdeep Patil</strong>, a passionate programmer who blends 
+        <em>anime aesthetics</em> with <em>real coding skills</em>.  
+        My coding journey started with curiosity, grew with consistency, 
+        and now it has become my identity. I enjoy writing clean, structured, 
+        and creative code that solves real-world problems. <br><br>
+        I believe **coding is like anime training**: every bug is a villain, 
+        every error is a challenge, and every solution is a victory.  
+        With expertise in Python, Java, HTML, CSS, and JavaScript, 
+        I aim to create digital experiences that inspire and empower.  
+      </p>
+      <img src="https://source.unsplash.com/900x400/?coding,computer" alt="Coding Image">
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2>🔥 Projects</h2>
+      <p>
+        I have worked on a variety of projects — from stylish portfolio websites 
+        to backend API systems. Every project represents my dedication and love for code.  
+      </p>
+      <div class="cards">
+        <div class="card">
+          <img src="https://source.unsplash.com/400x250/?website,design" alt="Website">
+          <h3>Anime Portfolio</h3>
+          <p>A stunning anime-inspired portfolio website with animations & effects.</p>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/400x250/?python,app" alt="Python Project">
+          <h3>Python App</h3>
+          <p>Backend data analyzer app using Python with interactive visualizations.</p>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/400x250/?java,programming" alt="Java Project">
+          <h3>Java Console Game</h3>
+          <p>A fun text-based adventure game coded entirely in Java.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="section">
+      <h2>⚙️ Tools & Source Codes</h2>
+      <p>Click on a tool below to explore related source code samples.</p>
+      <div class="tool-buttons">
+        <button onclick="showCode('python')">🐍 Python</button>
+        <button onclick="showCode('java')">☕ Java</button>
+        <button onclick="showCode('html')">🌐 HTML</button>
+        <button onclick="showCode('css')">🎨 CSS</button>
+        <button onclick="showCode('js')">⚡ JavaScript</button>
+      </div>
+      <pre id="code-box">Click a tool to see code...</pre>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>📩 Contact</h2>
+      <p>Email: <a href="mailto:harshdeep@example.com">harshdeep@example.com</a></p>
+      <div class="buttons">
+        <a href="https://github.com/" class="btn" target="_blank">GitHub</a>
+        <a href="docs/resume.pdf" class="btn" target="_blank">Resume</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Harshdeep Patil | Powered by Anime Energy 🔥</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
